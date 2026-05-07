@@ -1,0 +1,32 @@
+services:
+  worldmonitor:
+    environment:
+      REDIS_TOKEN: "your-redis-token"
+      UPSTASH_REDIS_REST_TOKEN: "your-upstash-token"
+      AISSTREAM_API_KEY: "your-aisstream-key"
+      FINNHUB_API_KEY: "your-finnhub-key"
+      EIA_API_KEY: "your-eia-key"
+      FRED_API_KEY: "your-fred-key"
+      NASA_FIRMS_API_KEY: "your-nasa-key"
+      AVIATIONSTACK_API: "your-aviationstack-key"
+      ALPHA_VANTAGE_API_KEY: "your-alpha-vantage-key"
+      GIE_API_KEY: "your-gie-key"
+      OTX_API_KEY: "your-otx-key"
+      ABUSEIPDB_API_KEY: "your-abuseipdb-key"
+      OPENAQ_API_KEY: "your-openaq-key"
+      WAQI_API_KEY: "your-waqi-key"
+      WINDY_WEBCAMS_API_KEY: "your-windy-key"
+      WINDY_MAP_FORECAST_API_KEY: "your-windy-forecast-key"
+      WINDY_PLUGINS_API_KEY: "your-windy-plugins-key"
+      AQICN_API_KEY: "your-aqicn-key"
+      OPENSKY_CLIENT_ID: "your-opensky-client-id"
+      OPENSKY_CLIENT_SECRET: "your-opensky-secret"
+      PURPLEAIR_API_KEY: "your-purpleair-key"
+      GROQ_API_KEY: "your-groq-key"
+      OPENROUTER_API_KEY: "your-openrouter-key"
+  redis-rest:
+    environment:
+      SRH_TOKEN: "your-srh-token"
+  ais-relay:
+    environment:
+      AISSTREAM_API_KEY: "your-aisstream-key"
